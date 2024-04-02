@@ -1,7 +1,9 @@
 En el desarrollo de este proyecto para el semestre 2024-1 , los integrantes de este cambiaron ,siendo solo uno de los 3 integrantes originales que siguen con el desarrollo de este ,el nuevo grupo estará conformado por Cristobal Guerrero, Lilly Guevara, Alejandro Rojo y Camila Rosales , en cual decidimos seguir con el proyecto de ayudar a los funcionarios del hospital.
 
 Alphas:
-1) Requisitos:
+
+
+1) **_Requisitos_**:
 
 	Estado actual: En progreso
 
@@ -12,7 +14,7 @@ Alphas:
 		en caso de que se quiera cambiar algo en la estructura que se tiene actualmente para seguir el proceso.
 
 
-2) stakeholder
+2) **_Stakeholder_**:
 
 	Estado actual: Aceptable
 
@@ -22,7 +24,7 @@ Alphas:
 		para mostrarle el estado actual del proyecto , dándonos su opinión de como se esta 
 		desarrollando el proyecto y que cosas hay que mejorar o cambiar cosas
 
-3) Oportunidad:
+3) **_Oportunidad_**:
 
 	Estado Actual: En Progreso.
 
@@ -34,7 +36,7 @@ Alphas:
 		y los recursos necesarios, así como abordar los desafíos potenciales.
 
 
-4) sistema de software
+4) **_sistema de software_**:
 
 	estado: en progreso
 
@@ -43,7 +45,7 @@ Alphas:
 		anterior grupo de trabajo aún quedan cosas por refinar, optimizar e implementar,  tal como un login 
 		integrado que permita mantener registro de quien está haciendo uso del software al momento.
 
-5) trabajo
+5) **_trabajo_**:
 
 	estado en progreso
 
@@ -53,19 +55,22 @@ Alphas:
 		para idear un plan de trabajo que nos permita ampliar el proyecto acogiendo requisitos nuevos que logremos identificar. 
 
 
-6) Forma de Trabajo:
+6) **_Forma de Trabajo_**:
 
 	Estado Actual: Aceptable.
 
 	Justificación:
-		Actualmente, nos encontramos en una fase de definición y establecimiento de un flujo de trabajo y un marco metodológico adecuado 
-		para el proyecto. Se están considerando diversas opciones de software de gestión de proyectos que complementen nuestras necesidades 
-		específicas y faciliten una comunicación más eficiente dentro del equipo. Además, estamos en conversaciones para determinar la regularidad de las reuniones, ya sea diarias, bisemanales o semanales, con el objetivo de mantener una sincronización efectiva  entre todos los miembros del equipo. 
-		Este enfoque nos permitirá avanzar de manera coordinada y eficiente hacia nuestros objetivos, asegurando una colaboración efectiva y un progreso constante en el proyecto.
+
+	Actualmente, nos encontramos en una fase de definición y establecimiento de un flujo de trabajo y un marco metodológico adecuado 
+	para el proyecto. Se están considerando diversas opciones de software de gestión de proyectos que complementen nuestras necesidades 
+	específicas y faciliten una comunicación más eficiente dentro del equipo. Además, estamos en conversaciones para determinar la 
+regularidad de las reuniones, ya sea diarias, bisemanales o semanales, con el objetivo de mantener una sincronización efectiva  entre 
+todos los miembros del equipo. Este enfoque nos permitirá avanzar de manera coordinada y eficiente hacia nuestros objetivos, asegurando 
+una colaboración efectiva y un progreso constante en el proyecto.
 
 
 
-7) Equipo
+7) **_Equipo_**
 
 	Estado actual: En Desarrollo
 
@@ -78,7 +83,7 @@ Alphas:
 ---ALPHAS IMPORTANTES---
 
 
-1)Requisitos
+**_1)Requisitos_**
 
 El Alpha de Requisitos se destaca como uno de los más importantes y juega un papel fundamental en el futuro del proyecto. ya que Su correcta identificación, 
 captura y gestión son críticas para asegurar que el proyecto cumpla con las expectativas de los stakeholders y entregue los resultados deseados dentro de los 
@@ -93,7 +98,7 @@ Medidas para Alcanzar el Siguiente Estado (Aceptable o Completo):
 -Revisiones Periódicas: Establecer revisiones periódicas de requisitos para garantizar que estén actualizados y alineados con las necesidades del negocio y las expectativas de los stakeholders.
 
 
-2)Equipo
+**_2)Equipo_**
 
 Uno de los Alpha a los cuales le vamos a dar mayor importancia actualmente va a ser el equipo , ya que al haber nuevo integrantes en el equipo de trabajo , 
 se debe hacer una capacitación de las herramientas que se van a utilizar en el desarrollo del proyecto , también se les debe explicar el contexto en 
@@ -107,9 +112,10 @@ Medidas para Alcanzar el Siguiente Estado (Aceptable o Completo):
 
 
 
-Riesgos Identificados:
+---RIESGOS IDENTIFICADOS---
 
-1) caso 1:
+**_Caso 1:_**
+
 
 Descripción del Riesgo: Retrasos en la entrega de terceros proveedores de componentes clave.
 
@@ -125,7 +131,8 @@ Este riesgo se relaciona específicamente con la posibilidad de que los requisit
 
 Estado del Riesgo: Activo y no mitigado.
 
-2) Caso 2:
+**_Caso 2:_**
+
 
 Descripción de riesgo: Incoherencias en las horas de atención de los pacientes del hospital ,al haber horas fuera de los rangos asignados.
 
@@ -139,7 +146,7 @@ Medidas de mitigación: Implementar en el código del software una función que 
 
 estado de riego: Activo y no mitigado.
 
-3) Caso 3:
+**_Caso 3:_**
 
 Descripción del Riesgo: Falta de entrenamiento adecuado del personal en el uso del nuevo sistema.
 
@@ -152,3 +159,26 @@ Probabilidad de Ocurrencia: Media.
 Medidas de Mitigación: Implementar un plan de capacitación exhaustivo que incluya sesiones presenciales y/o virtuales, manuales de usuario detallados y acceso a soporte técnico continuo. Además, es crucial identificar a los usuarios clave y garantizar que reciban una formación más intensiva para actuar como multiplicadores de conocimiento dentro del equipo.
 
 Estado del Riesgo: Activo y no mitigado.
+
+
+
+
+--ORDEN DE RIESGOS SEGUN EXPOSICION--
+
+Riesgo 1: Impacto Medio, Probabilidad Alta -> Riesgo de Alta Exposición.
+
+	La exposición al riesgo es alta debido a la combinación de un impacto medio y 
+	una probabilidad de ocurrencia alta. Esto significa que es probable que ocurra con frecuencia 
+	y tendría un impacto significativo en el proyecto si sucede.
+
+Riesgo 3: Impacto Alto, Probabilidad Media -> Riesgo de Alta Exposición.
+
+	la exposición al riesgo es alta debido al impacto potencial alto y una probabilidad de ocurrencia moderada.
+	Aunque es menos probable que ocurra que el Riesgo 1, su impacto potencial más alto compensa esto y lo coloca 
+        en una categoría de exposición alta similar al Riesgo 2.
+	
+Riesgo 2: Impacto Alto, Probabilidad Media -> Riesgo de Alta Exposición.
+
+	Este riesgo se clasificó en tercer lugar debido a su impacto potencial alto y una probabilidad de ocurrencia media. Aunque su probabilidad de 
+        ocurrencia no es tan alta como la del Riesgo 1, su impacto potencial más alto compensa esto y lo coloca en una categoría de riesgo similar al 
+        Riesgo 3.
