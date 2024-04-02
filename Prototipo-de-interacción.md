@@ -2,10 +2,12 @@ En este caso, probaremos como alguien del personal que tiene el cargo de médico
 
 Para el uso de este programa primero debe tener el framework de stack-mern instalados, pasa así poder tener instalado los componentes básicos de react y node, para así poder tener los elementos básicos de react ya preparados. Luego de eso dentro de la carpeta client/src se cambia el código que se tiene dentro del archivo App.js por el que esta en la parte de abajo y lo guardamos , por ultimo en la terminal nos ponemos en la carpeta client y ejecutamos el comando "npm start" para subir la pagina y así podemos ver que el archivo ya esta funcionando.
 
-Vista de la página: image
+Vista de la página:
+![image](https://github.com/Nachops/INF236P201G15/assets/144069721/24b4b332-2c6e-419a-a825-f894d5f1abb0)
 
 Código utilizado para el prototipo:
 
+```javascript
 import './App.css';
 import "bootstrap/dist/css/bootstrap.min.css";
 import react, {useState} from 'react';
@@ -60,7 +62,11 @@ function App() {
 }
 
 export default App;
+```
+
 Para la consulta mostrada en la imagen tabla de datos, tenemos el siguiente codigo que muestra la consulta a la base de datos.
+
+```javascript
 
 const ObtenerDatos = async () => {
     try {
@@ -87,3 +93,5 @@ const ObtenerDatos = async () => {
 };
 
 ObtenerDatos()
+
+```
