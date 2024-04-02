@@ -9,4 +9,4 @@ _Página de inicio de la Wiki_
 * [Evidencias del proyecto](https://github.com/Nachops/INF236P201G15/wiki/evidencias)
 * [Evidencias del prototipo de interaccion](https://github.com/Nachops/INF236P201G15/wiki/Prototipo-de-interacci%C3%B3n)
 * [Resultado proyecto](https://github.com/Nachops/INF236P201G15/wiki/Resultado-proyecto)
-* [Retrospectiva](https://github.com/Nachops/INF236P201G15/wiki/retrospectiva)
+* [Retrospectiva](https://github.com/pinkyig/INF225-grupo8/wiki/retrospectiva)
