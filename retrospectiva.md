@@ -167,9 +167,7 @@ Estado del Riesgo: Activo y no mitigado.
 
 Riesgo 1: Impacto Medio, Probabilidad Alta -> Riesgo de Alta Exposición.
 
-	La exposición al riesgo es alta debido a la combinación de un impacto medio y 
-	una probabilidad de ocurrencia alta. Esto significa que es probable que ocurra con frecuencia 
-	y tendría un impacto significativo en el proyecto si sucede.
+La exposición al riesgo es alta debido a la combinación de un impacto medio y  una probabilidad de ocurrencia alta. Esto significa que es probable que ocurra con frecuencia y tendría un impacto significativo en el proyecto si sucede.
 
 Riesgo 3: Impacto Alto, Probabilidad Media -> Riesgo de Alta Exposición.
 
