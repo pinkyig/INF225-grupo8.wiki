@@ -171,12 +171,8 @@ La exposición al riesgo es alta debido a la combinación de un impacto medio y 
 
 Riesgo 3: Impacto Alto, Probabilidad Media -> Riesgo de Alta Exposición.
 
-	la exposición al riesgo es alta debido al impacto potencial alto y una probabilidad de ocurrencia moderada.
-	Aunque es menos probable que ocurra que el Riesgo 1, su impacto potencial más alto compensa esto y lo coloca 
-        en una categoría de exposición alta similar al Riesgo 2.
+la exposición al riesgo es alta debido al impacto potencial alto y una probabilidad de ocurrencia moderada. Aunque es menos probable que ocurra que el Riesgo 1, su impacto potencial más alto compensa esto y lo coloca en una categoría de exposición alta similar al Riesgo 2.
 	
 Riesgo 2: Impacto Alto, Probabilidad Media -> Riesgo de Alta Exposición.
 
-	Este riesgo se clasificó en tercer lugar debido a su impacto potencial alto y una probabilidad de ocurrencia media. Aunque su probabilidad de 
-        ocurrencia no es tan alta como la del Riesgo 1, su impacto potencial más alto compensa esto y lo coloca en una categoría de riesgo similar al 
-        Riesgo 3.
+Este riesgo se clasificó en tercer lugar debido a su impacto potencial alto y una probabilidad de ocurrencia media. Aunque su probabilidad de ocurrencia no es tan alta como la del Riesgo 1, su impacto potencial más alto compensa esto y lo coloca en una categoría de riesgo similar al Riesgo 3.
