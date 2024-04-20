@@ -1,5 +1,6 @@
 _Página de inicio de la Wiki_
 
+* [wiki original](https://github.com/Nachops/INF236P201G15/wiki)
 * [Objetivos y criterios de éxito del proyecto](Objetivos-y-criterios-de-éxito-del-proyecto)
 * [Actores relevantes](actores-relevantes)
 * [Diagrama de contexto](Diagrama-de-contexto.)
