@@ -1,1 +1,1 @@
-![anysof](https://github.com/Nachops/INF236P201G15/assets/141605927/69225d41-ef30-40ba-969f-f7037f6ddbca)
+![captura](https://github.com/pinkyig/INF225-grupo8/assets/144069721/c654de54-1966-4a45-a43a-ca0c3a376b45)
