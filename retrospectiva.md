@@ -16,7 +16,7 @@ Alphas:
 
 2) **_Stakeholder_**:
 
-	Estado actual: Aceptable
+	Estado actual: Involucrados
 
 	justificación: 
 		las personas que usaran este proyecto fueron identificas como los funcionarios 
@@ -26,7 +26,7 @@ Alphas:
 
 3) **_Oportunidad_**:
 
-	Estado Actual: En Progreso.
+	Estado Actual: Desarrollo de la propuesta.
 
 	Justificación:
 		Se ha evaluado inicialmente la oportunidad de mejorar el proceso de gestión de citas de 
@@ -38,7 +38,7 @@ Alphas:
 
 4) **_sistema de software_**:
 
-	estado: en progreso
+	estado: Usable
 
 	justificación: 
 		si bien se ha desarrollado el sistema de software según requisitos definidos e identificados por el 
@@ -47,7 +47,7 @@ Alphas:
 
 5) **_trabajo_**:
 
-	estado en progreso
+	estado: En progreso.
 
 	justificación: 
 		estamos aun en etapas tempranas de analizar posibles fallas o falencias del sistema de software para 
@@ -57,7 +57,7 @@ Alphas:
 
 6) **_Forma de Trabajo_**:
 
-	Estado Actual: Aceptable.
+	Estado Actual: En uso.
 
 	Justificación:
 
@@ -72,7 +72,7 @@ una colaboración efectiva y un progreso constante en el proyecto.
 
 7) **_Equipo_**
 
-	Estado actual: En Desarrollo
+	Estado actual: En Normatividad.
 
 	Justificación: 
 		Los integrantes del equipo han identificado sus falencias personales en la utilización de programas necesarios para la realización del proyecto, 
