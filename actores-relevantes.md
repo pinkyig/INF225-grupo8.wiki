@@ -11,3 +11,5 @@ Basándonos en la información proporcionada mediante en los cambios solicitados
 - **Tecnólogos Médicos**: Encargados de realizar exámenes de radiografías y ecografías. Ejecutan los exámenes, asisten en la preparación y realizan el seguimiento de los pacientes. Tienen acceso al sistema para registrar la atención a pacientes y gestionar citas.
 
 - **Médicos Radiólogos**: Especialistas en la realización de exámenes de tomografías y resonancias magnéticas. Supervisan y ejecutan exámenes complejos, accediendo al sistema para programar y registrar exámenes según sea necesario.
+
+- **Pacientes**: Actores fundamentales en el proceso de atención médica. Utilizan la plataforma en línea para gestionar sus propias citas. Confirman, cancelan o modifican citas existentes, contribuyendo así a una experiencia de atención más ágil y personalizada.
