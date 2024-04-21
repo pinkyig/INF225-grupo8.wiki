@@ -11,3 +11,4 @@ _Página de inicio de la Wiki_
 * [Evidencias del prototipo de interaccion](Prototipo-de-interacci%C3%B3n)
 * [Resultado proyecto](Resultado-proyecto)
 * [Retrospectiva](retrospectiva)
+* [desarrollo-del-proyecto](desarrollo-del-proyecto)
