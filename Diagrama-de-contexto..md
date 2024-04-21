@@ -1,1 +1,1 @@
-![diagramaV4](https://github.com/Nachops/INF236P201G15/assets/144194768/6a45438f-bf48-4178-b702-1e8d215816af)
+![Captura](https://github.com/pinkyig/INF225-grupo8/assets/144069721/79ad2ff1-c621-4c3d-8b73-34f021f7ee09)
