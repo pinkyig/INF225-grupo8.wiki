@@ -3,4 +3,4 @@ El proceso trata de la creación de un programa que funciona para ver , organiza
 El jefe de unidad de imagenología supervisa y distribuye las hora de los funcionarios del hospital de imagenología, también es capaz de observar todo los cambios que se realizan dentro del sector de imagenología del hospital , como cambio de hora , eliminación de hora o agregar una hora , viendo además quien fue el que realizo aquellos cambios en los registros del hospital, por ultimo puede ver la cantidad de personas que vinieron a atenderse dentro del hospital.
 
 ![Diagrama de Flujo Desarrollo de Procesos Moderno Beige y Rosa (3)](https://github.com/pinkyig/INF225-grupo8/assets/129117588/9eeac7c6-86b5-4f4d-a800-f04c226bb9ff)
-(Diagrama de flujo del proceso desde la perspectiva del paciente)
+(Diagrama de flujo del proceso desde la perspectiva del cliente)
