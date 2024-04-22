@@ -12,3 +12,4 @@ _Página de inicio de la Wiki_
 * [Resultado proyecto](Resultado-proyecto)
 * [Retrospectiva](retrospectiva)
 * [desarrollo del proyecto](desarrollo-del-proyecto)
+* [proceso](proceso)
