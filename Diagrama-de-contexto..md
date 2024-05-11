@@ -1,1 +1,3 @@
 ![Captura](https://github.com/pinkyig/INF225-grupo8/assets/144069721/79ad2ff1-c621-4c3d-8b73-34f021f7ee09)
+
+basado en las nuevas peticiones y nuevas acciones que se nos piden que tenga los usuarios del software , se tenia que actualizar las relaciones que tiene las diferentes entidades que se relacionan con el este , para así entender que son los nuevos aspectos que hay que tener en cuenta durante el desarrollo del proyecto 
