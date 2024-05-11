@@ -1,1 +1,3 @@
 ![captura](https://github.com/pinkyig/INF225-grupo8/assets/144069721/c654de54-1966-4a45-a43a-ca0c3a376b45)
+
+los cambios que se realizaron fueron realizado por las nuevas variables que menciono el cliente del proyecto , que se encontraron importante para el desarrollo del proyecto , también nuevas cosas a tener en cuenta por ejemplo de que el paciente pueda ver sus horas agendas y si están pendientes o no 
