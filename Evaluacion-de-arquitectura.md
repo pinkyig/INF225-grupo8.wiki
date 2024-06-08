@@ -13,4 +13,5 @@ Analisis en nuestro proyecto: Para esto estamos implementando un sistema de logi
 
 ## Trade-offs:
 Debido al tiempo limitado del proyecto no se puede implementar soluciones y una cantidad inmensa de pruebas todos los problemas que se presenten, bajando la calidad en pro de reducir el tiempo de trabajo
+
 Estandarización de los valores en la base de datos al no permitir campos nulos en las diferentes clases involucradas, esto permitiendo una mejor estandarización de los valores, facilitando el procesamiento y análisis , pero disminuyendo la flexibilidad de datos , lo cual significa que un aumento en la complejidad en la validación de los datos ingresados permitidos.
