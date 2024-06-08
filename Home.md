@@ -13,4 +13,4 @@ _Página de inicio de la Wiki_
 * [Retrospectiva](retrospectiva)
 * [desarrollo del proyecto](desarrollo-del-proyecto)
 * [proceso](proceso)
-* [Evaluacion de arquitectura](Evaluacion de arquitectura)
+* [Evaluacion de arquitectura](Evaluacion-de-arquitectura)
